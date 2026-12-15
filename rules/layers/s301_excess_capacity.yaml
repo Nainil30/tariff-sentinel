@@ -1,0 +1,66 @@
+# PROPOSED Section 301 action on structural excess capacity (14 economies).
+# Not in force. No effective date. Used only by the excess_capacity_* scenarios.
+action_id: s301_excess_capacity
+name: Section 301 structural excess capacity (proposed)
+authority: Section 301, Trade Act of 1974
+destination: US
+status: proposed
+verification: needs_verification
+effective_from: null
+effective_to: null
+exemption_lists: [excess_capacity_annex_a, s232_goods_9903_05_90]
+net_of: ["s301_forced_labor.*"]   # importers pay the higher of this and the forced-labor 301
+source_urls:
+  - https://www.federalregister.gov/documents/2026/12/03/2026-24542/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301-investigation-of-acts
+  - https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301-investigation-of-acts
+  - https://www.hqts.com/section-301-proposed-tariffs-2027-rates/
+last_verified: 2026-12-14
+notes: >
+  Proposed Nov 25, 2026 (FR notices published Dec 3, 2026). Requests to appear due Jan 5, 2027;
+  hearings from Jan 25, 2027. Rates from secondary sources (rate tables are in the FR annexes) and
+  must be confirmed. Mexico found actionable Dec 11, 2026 with action deferred; Norway no
+  determination. For EU, Japan, Korea, Switzerland and Taiwan the rate is net of MFN (modeled as
+  a total cap). China's Annex A goods are reported at 10% rather than exempt.
+variants:
+  - id: vn35
+    country_scope: [VN]
+    rate: 0.35
+    rate_type: net_of
+  - id: in25
+    country_scope: [IN]
+    rate: 0.25
+    rate_type: net_of
+  - id: cn20
+    country_scope: [CN]
+    exemption_lists: [s232_goods_9903_05_90]
+    hts_exclude: ["8471", "847330", "851713", "851762", "852852", "8541", "8542"]
+    rate: 0.20
+    rate_type: net_of
+  - id: cn_annex_a10
+    country_scope: [CN]
+    exemption_lists: [s232_goods_9903_05_90]
+    hts_scope: ["8471", "847330", "851713", "851762", "852852", "8541", "8542"]
+    rate: 0.10
+    rate_type: net_of
+  - id: sg20
+    country_scope: [SG]
+    rate: 0.20
+    rate_type: net_of
+  - id: asean18
+    country_scope: [MY, TH, ID, KH]
+    rate: 0.18
+    rate_type: net_of
+  - id: bd18
+    country_scope: [BD]
+    rate: 0.18
+    rate_type: net_of
+  - id: tw_kr15
+    country_scope: [TW, KR]
+    rate: 0.15
+    rate_type: net_of
+    cap: 0.15
+  - id: eu_jp_ch15
+    country_scope: [EU, JP, CH]
+    rate: 0.15
+    rate_type: net_of
+    cap: 0.15

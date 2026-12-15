@@ -1,0 +1,163 @@
+[ {
+  "htsno" : "9903.79.01",
+  "indent" : "0",
+  "description" : "Semiconductor articles as provided for in subdivisions (a) and (b) of U.S. note 39 to this subchapter",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading + 25%",
+  "special" : "The duty provided in the applicable subheading + 25%",
+  "other" : "The duty provided in the applicable subheading + 25%",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.02",
+  "indent" : "0",
+  "description" : "Articles as provided for in subdivision (c) of U.S. note 39 to this subchapter",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.03",
+  "indent" : "0",
+  "description" : "Semiconductor articles, as defined in subdivision (b) of U.S. note 39 to this subchapter, that are for use in U.S. data centers, as defined in subdivision (d) of U.S. note 39 to this subchapter",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.04",
+  "indent" : "0",
+  "description" : "Semiconductor articles, as defined in subdivision (b) of U.S. note 39 to this subchapter, that are for repairs or replacement in the United States",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.05",
+  "indent" : "0",
+  "description" : "Semiconductor articles, as defined in subdivision (b) of U.S. note 39 to this subchapter, that are for research and development in the United States, as defined in subdivision (d) of U.S. note 39 to this subchapter",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.06",
+  "indent" : "0",
+  "description" : "Semiconductor articles, as defined in subdivision (b) of U.S. note 39 to this subchapter, that are for use by startups in the United States, as defined in subdivision (d) of U.S. note 39 to this subchapter",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.07",
+  "indent" : "0",
+  "description" : "Semiconductor articles, as defined in subdivision (b) of U.S. note 39 to this subchapter, that are for use in non-data center consumer electronics applications in the United States",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.08",
+  "indent" : "0",
+  "description" : "Semiconductor articles, as defined in subdivision (b) of U.S. note 39 to this subchapter, that are for use in non-data center civil industrial applications in the United States",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "9903.79.09",
+  "indent" : "0",
+  "description" : "Semiconductor articles, as defined in subdivision (b) of U.S. note 39 to this subchapter, that are for use in United States public sector applications",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "The duty provided in the applicable subheading",
+  "special" : "The duty provided in the applicable subheading",
+  "other" : "The duty provided in the applicable subheading",
+  "footnotes" : [ {
+    "columns" : [ "stat", "units" ],
+    "marker" : "1",
+    "value" : " See chapter 99 statistical note 1. ",
+    "type" : "footnote"
+  } ],
+  "quotaQuantity" : null,
+  "additionalDuties" : "",
+  "addiitionalDuties" : null
+} ]

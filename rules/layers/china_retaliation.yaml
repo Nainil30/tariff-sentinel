@@ -1,0 +1,20 @@
+# Non-US destination example: China's levy on US-origin goods kept under the truce.
+action_id: cn_retaliation
+name: China additional tariff on US-origin goods (truce level)
+authority: PRC Customs Tariff Commission
+destination: CN
+status: in_force
+verification: needs_verification
+effective_from: 2025-11-10
+effective_to: 2027-01-10
+source_urls:
+  - https://www.supplychaindive.com/news/us-china-officially-extend-trade-war-truce-by-2-months/874107/
+last_verified: 2026-12-14
+notes: >
+  Truce extended to Jan 10, 2027. No synthetic product is US-origin, so this rule does not move
+  the demo numbers; it shows that the engine handles non-US destinations.
+variants:
+  - id: us_origin10
+    country_scope: [US]
+    rate: 0.10
+    rate_type: additive

@@ -1,0 +1,8 @@
+scenario_id: mexico_loses_usmca
+title: Mexico builds lose USMCA qualification
+description: Forced-labor 301 (10%) and MPF apply to Mexico lanes that qualify today.
+effective_date: 2027-01-01
+lane_overrides:
+  MX: {usmca_qualifies: false}
+assumptions:
+  - "Models a regional value content shortfall or a USMCA review outcome."

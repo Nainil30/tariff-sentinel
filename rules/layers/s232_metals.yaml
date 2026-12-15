@@ -1,0 +1,59 @@
+action_id: s232_metals
+name: Section 232 steel, aluminum and copper (restructured Apr 6, 2026)
+authority: Section 232, Trade Expansion Act of 1962
+destination: US
+status: in_force
+verification: needs_verification
+effective_from: 2026-04-06
+effective_to: null
+supersedes: ["s301_forced_labor.*", "s122_surcharge.*", "ieepa_reciprocal.*"]
+source_urls:
+  - https://www.federalregister.gov/documents/2026/04/09/2026-06960/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states
+  - https://www.federalregister.gov/documents/2026/06/04/2026-11314/further-adjusting-the-tariff-regimes-for-imports-of-aluminum-steel-and-copper-into-the-united-states
+  - https://hts.usitc.gov/search?query=9903.82.02
+last_verified: 2026-12-14
+notes: >
+  Proclamation 11021 moved to full-value duties: 50% on articles of aluminum, steel and copper
+  (9903.82.02) and generally 25% on certain derivative articles, with reduced UK rates and a
+  temporarily reduced 15% tier (expanded by Proclamation 11032). How each BOM line maps to these
+  tiers depends on U.S. note 16 and must be confirmed, hence needs_verification.
+variants:
+  - id: articles_50
+    ch99_codes: ["9903.82.02"]
+    country_scope: ["*"]
+    country_exclude: [UK]
+    hts_scope: ["7326", "7616"]
+    rate: 0.50
+    rate_type: additive
+---
+action_id: s232_metals_content
+name: Section 232 steel and aluminum derivatives, content basis (before Apr 6, 2026)
+authority: Section 232, Trade Expansion Act of 1962
+destination: US
+status: expired
+verification: needs_verification
+effective_from: 2025-06-04
+effective_to: 2026-04-06
+supersedes: ["s301_forced_labor.*", "s122_surcharge.*", "ieepa_reciprocal.*"]
+source_urls:
+  - https://www.federalregister.gov/documents/2025/06/09/2025-10524/adjusting-imports-of-aluminum-and-steel-into-the-united-states
+last_verified: 2026-12-14
+notes: >
+  From June 4, 2025 the 50% duty on derivative articles applied to the value of the steel or
+  aluminum content only. Replaced by full-value duties on Apr 6, 2026. Kept for refund and
+  history calculations.
+variants:
+  - id: steel_content_50
+    ch99_codes: ["9903.81.91"]
+    country_scope: ["*"]
+    hts_scope: ["7326", "7616", "8473", "8517"]
+    rate: 0.50
+    rate_type: content_based
+    content_metal: steel
+  - id: aluminum_content_50
+    ch99_codes: ["9903.85.08"]
+    country_scope: ["*"]
+    hts_scope: ["7326", "7616", "8473", "8517"]
+    rate: 0.50
+    rate_type: content_based
+    content_metal: aluminum

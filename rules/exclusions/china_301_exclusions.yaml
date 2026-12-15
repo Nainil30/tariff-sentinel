@@ -1,0 +1,16 @@
+# China Section 301 product exclusions (178 in force, extended to Jan 9, 2027 11:59 p.m. ET).
+# The real list is product-description based (9903.88.69 / 9903.88.70). It is NOT reproduced here.
+# The single entry below is ILLUSTRATIVE so the engine and the china_truce_lapses scenario can be shown.
+exclusions:
+  - exclusion_id: cn301-excl-illustrative-001
+    hts: "8544.42.20.00"
+    description: "ILLUSTRATIVE: insulated telecom cable assemblies with connectors (synthetic match)"
+    origin: CN
+    applies_to: ["s301_china_2018.*"]
+    effective_from: 2025-11-30
+    effective_to: 2027-01-10
+    illustrative: true
+    verification: needs_verification
+    source_urls:
+      - https://www.federalregister.gov/documents/2026/11/10/2026-22925/notice-of-product-exclusion-extensions-chinas-acts-policies-and-practices-related-to-technology-transfer-intellectual-property-and
+    last_verified: 2026-12-14

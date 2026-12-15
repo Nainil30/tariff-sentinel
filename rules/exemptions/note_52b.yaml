@@ -1,0 +1,25 @@
+list_id: note_52b
+name: U.S. note 52(b) to Chapter 99 - products exempt from the forced-labor Section 301
+ch99_code: "9903.05.86"
+status: in_force
+verification: verified
+version: 2026-hts-rev24
+hts_prefixes: ["8471", "847330", "85171300", "85176200", "8486", "8541", "8542", "852351"]
+hts_prefix_exceptions: ["854142", "854143"]
+item_verification:
+  "852351": needs_verification
+source_urls:
+  - https://hts.usitc.gov/search?query=9903.05.86
+  - https://airliftusa.com/tariff-updates/taiwan
+  - https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies-related-to-the-failure-of-each-economy-to-impose
+last_verified: 2026-12-14
+notes: >
+  Heading 9903.05.86 verified in HTS 2026 Rev 24. The note text itself is published in the HTS
+  Chapter 99 PDF; the list here follows it as summarized by secondary sources: 8471 computers,
+  8473.30 computer parts, 8517.13 smartphones, 8517.62 network equipment, 8486 semiconductor
+  equipment and most 8541/8542 lines (solar cells 8541.42/43 excluded). 8523.51 (SSDs) could not
+  be confirmed and is flagged. Power supplies (8504.40) are NOT on the list.
+history:
+  - version: 2026-hts-rev18
+    date: 2026-07-24
+    change: list created with the forced-labor action

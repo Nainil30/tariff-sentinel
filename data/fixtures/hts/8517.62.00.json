@@ -1,0 +1,53 @@
+[ {
+  "htsno" : "8517.62.00",
+  "indent" : "2",
+  "description" : "Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus",
+  "superior" : null,
+  "units" : [ ],
+  "general" : "Free",
+  "special" : "",
+  "other" : "35%",
+  "footnotes" : [ ],
+  "quotaQuantity" : null,
+  "additionalDuties" : null,
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "8517.62.00.10",
+  "indent" : "3",
+  "description" : "Modems, of a kind used with data processing machines of heading 8471",
+  "superior" : null,
+  "units" : [ "No." ],
+  "general" : "",
+  "special" : "",
+  "other" : "",
+  "footnotes" : [ ],
+  "quotaQuantity" : null,
+  "additionalDuties" : null,
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "8517.62.00.20",
+  "indent" : "3",
+  "description" : "Switching and routing apparatus",
+  "superior" : null,
+  "units" : [ "No." ],
+  "general" : "",
+  "special" : "",
+  "other" : "",
+  "footnotes" : [ ],
+  "quotaQuantity" : null,
+  "additionalDuties" : null,
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "8517.62.00.90",
+  "indent" : "3",
+  "description" : "Other",
+  "superior" : null,
+  "units" : [ "No." ],
+  "general" : "",
+  "special" : "",
+  "other" : "",
+  "footnotes" : [ ],
+  "quotaQuantity" : null,
+  "additionalDuties" : null,
+  "addiitionalDuties" : null
+} ]

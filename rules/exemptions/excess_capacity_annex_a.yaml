@@ -1,0 +1,17 @@
+list_id: excess_capacity_annex_a
+name: Proposed excess-capacity Section 301, Annex A product exemptions
+status: proposed
+verification: needs_verification
+version: proposal-2026-11-25
+hts_prefixes: ["8471", "847330", "851713", "851762", "852852", "8541", "8542"]
+source_urls:
+  - https://www.techtimes.com/articles/331567/20261126/ustr-proposes-section-301-tariffs-taiwan-electronics-pcs-servers-exempt-chargers-exposed.htm
+  - https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301-investigation-of-acts
+last_verified: 2026-12-14
+notes: >
+  Proposed only. Each economy's notice has its own annex; this is the common electronics core
+  reported by secondary sources. Chargers and power supplies (8504.40) are exposed.
+history:
+  - version: proposal-2026-11-25
+    date: 2026-11-25
+    change: proposed with the notices of determination

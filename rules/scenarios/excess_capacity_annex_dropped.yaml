@@ -1,0 +1,12 @@
+scenario_id: excess_capacity_annex_dropped
+title: Excess-capacity 301, Annex A loses 8517.62 (stress test)
+description: Same as proposed, but network equipment (8517.62) loses its Annex A exemption.
+effective_date: 2027-03-01
+activate_rules: ["s301_excess_capacity.*"]
+exemption_overrides:
+  excess_capacity_annex_a: {remove_prefixes: ["851762"]}
+rule_overrides:
+  s301_excess_capacity.cn_annex_a10: {hts_scope: ["8471", "847330", "851713", "852852", "8541", "8542"]}
+  s301_excess_capacity.cn20: {hts_exclude: ["8471", "847330", "851713", "852852", "8541", "8542"]}
+assumptions:
+  - "Stress test only: nothing proposed removes 8517.62 from Annex A."

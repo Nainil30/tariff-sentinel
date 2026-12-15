@@ -1,0 +1,7 @@
+scenario_id: china_truce_lapses
+title: US-China truce lapses
+description: China Section 301 product exclusions expire on Jan 10, 2027 and are not renewed.
+effective_date: 2027-01-10
+expire_exclusions_on: 2027-01-10
+assumptions:
+  - "Only the (illustrative) exclusion in rules/exclusions is affected."

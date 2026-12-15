@@ -1,0 +1,34 @@
+# Section 301 China (technology transfer / IP), Lists 1-4A from 2018-2019, still in force.
+action_id: s301_china_2018
+name: Section 301 China Lists 1-4A
+authority: Section 301, Trade Act of 1974
+destination: US
+status: in_force
+verification: verified
+effective_from: 2018-07-06
+effective_to: null
+exemption_lists: []
+source_urls:
+  - https://www.federalregister.gov/documents/2026/10/07/2026-20510/continuation-of-actions-chinas-acts-policies-and-practices-related-to-technology-transfer-intellectual-property-and
+  - https://hts.usitc.gov/search?query=9903.88.03
+last_verified: 2026-12-14
+notes: >
+  Heading rates (25% Lists 1-3, 7.5% List 4A) verified in the HTS. Which list a given BOM
+  subheading sits on is taken from U.S. note 20 and must be confirmed per part; the list
+  membership used here is marked needs_verification per variant. Product exclusions live in
+  rules/exclusions/china_301_exclusions.yaml.
+variants:
+  - id: list1_2_3_25
+    ch99_codes: ["9903.88.01", "9903.88.02", "9903.88.03"]
+    country_scope: [CN, HK]
+    hts_scope: ["85176200", "85177900", "85044095", "85044085", "85444220", "84145965", "85423100", "85423200"]
+    rate: 0.25
+    rate_type: additive
+    verification: needs_verification
+  - id: list4a_75
+    ch99_codes: ["9903.88.15"]
+    country_scope: [CN, HK]
+    hts_scope: ["85171300"]
+    rate: 0.075
+    rate_type: additive
+    verification: needs_verification

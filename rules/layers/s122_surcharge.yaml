@@ -1,0 +1,30 @@
+action_id: s122_surcharge
+name: Section 122 temporary import surcharge (historical)
+authority: Section 122, Trade Act of 1974
+destination: US
+status: expired
+verification: verified
+effective_from: 2026-02-24
+effective_to: 2026-07-24
+usmca_exempt: true      # 9903.03.07 (Canada) / 9903.03.08 (Mexico)
+in_transit_rule:
+  loaded_before: 2026-02-24
+  entered_before: 2026-02-28
+  ch99_code: "9903.03.02"
+source_urls:
+  - https://www.federalregister.gov/documents/2026/02/25/2026-03824/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems
+  - https://hts.usitc.gov/search?query=9903.03.01
+  - https://www.skadden.com/insights/publications/2026/05/us-trade-court-strikes-down-section-122-tariffs
+last_verified: 2026-12-14
+notes: >
+  Proclamation 11012: 10% for 150 days from Feb 24, 2026 (expired Jul 24, 2026). The CIT held it
+  unlawful on May 7, 2026 (relief limited to the plaintiffs); the government appealed and the
+  Federal Circuit stayed the judgment. No CBP refund process as of Dec 2026. Annex product
+  exemptions under note 2(aa)(ii)-(iii) are not modeled (needs_verification for electronics).
+variants:
+  - id: all10
+    ch99_codes: ["9903.03.01"]
+    country_scope: ["*"]
+    rate: 0.10
+    rate_type: additive
+    verification: needs_verification

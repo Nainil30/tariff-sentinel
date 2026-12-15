@@ -1,0 +1,18 @@
+list_id: s232_goods_9903_05_90
+name: Section 232 goods exempt from the forced-labor Section 301 (9903.05.90)
+ch99_code: "9903.05.90"
+status: in_force
+verification: needs_verification
+version: 2026-hts-rev24
+hts_prefixes: ["72", "73", "74", "76"]
+source_urls:
+  - https://hts.usitc.gov/search?query=9903.05.90
+last_verified: 2026-12-14
+notes: >
+  9903.05.90 covers articles of aluminum, steel or copper and derivative articles, vehicles and
+  parts and other 232 goods. Approximated here by HTS chapters 72, 73, 74 and 76; derivative
+  articles in other chapters are handled through `supersedes` on the 232 rules.
+history:
+  - version: 2026-hts-rev18
+    date: 2026-07-24
+    change: list created

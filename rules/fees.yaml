@@ -1,0 +1,20 @@
+mpf_rate: 0.003464
+mpf_min: 34.58
+mpf_max: 670.86
+mpf_fiscal_year: FY2027 (Oct 1, 2026 - Sep 30, 2027)
+mpf_usmca_exempt: true
+hmf_rate: 0.00125           # ocean shipments only
+broker_fee_per_entry: 125.00   # ASSUMPTION for planning, not an official figure
+bond_per_entry: 5.00           # ASSUMPTION: continuous bond cost spread per entry
+units_per_entry:               # ASSUMPTION: typical units per formal entry, by flow
+  finished: 40
+  spare: 200
+  component: 1
+source_urls:
+  - https://www.federalregister.gov/documents/2026/07/31/2026-15530/customs-user-fees-to-be-adjusted-for-inflation-in-fiscal-year-2027
+last_verified: 2026-12-14
+history:
+  - fiscal_year: FY2026
+    mpf_min: 33.58
+    mpf_max: 651.50
+    verification: needs_verification

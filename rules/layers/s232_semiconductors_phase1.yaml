@@ -1,0 +1,28 @@
+action_id: s232_semis_p1
+name: Section 232 semiconductors, Phase 1 (advanced computing chips)
+authority: Section 232, Trade Expansion Act of 1962
+destination: US
+status: in_force
+verification: verified
+effective_from: 2026-01-15
+effective_to: null
+end_use_exemptions: [us_data_center, us_repair, us_rnd, us_startup, us_public_sector]
+supersedes: ["s301_forced_labor.*", "s122_surcharge.*"]
+source_urls:
+  - https://www.federalregister.gov/documents/2026/01/20/2026-01052/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative-products-into-the-united-states
+  - https://hts.usitc.gov/search?query=9903.79.01
+  - https://www.strtrade.com/trade-news-resources/tariff-actions-resources/section-232-investigation-semiconductors
+last_verified: 2026-12-14
+notes: >
+  9903.79.01 "+ 25%" for semiconductor articles in U.S. note 39(a)/(b); exemptions 9903.79.02-.09
+  include U.S. data center use (9903.79.03), repairs, R&D, startups. CBP CSMS #67400472.
+  Coverage is a narrow set of advanced computing chips, modeled with the attribute
+  s232_advanced_chip. No switch ASIC in the synthetic BOM carries that attribute.
+variants:
+  - id: adv_chips25
+    ch99_codes: ["9903.79.01"]
+    country_scope: ["*"]
+    hts_scope: ["854231", "854232", "8473301"]
+    requires_attributes: [s232_advanced_chip]
+    rate: 0.25
+    rate_type: additive

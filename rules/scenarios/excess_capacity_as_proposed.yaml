@@ -1,0 +1,8 @@
+scenario_id: excess_capacity_as_proposed
+title: Excess-capacity 301 as proposed
+description: Proposed net-of rates by economy; Annex A electronics exemptions kept.
+effective_date: 2027-03-01
+activate_rules: ["s301_excess_capacity.*"]
+assumptions:
+  - "Effective date assumed Mar 1, 2027 (none has been set; hearings start Jan 25, 2027)."
+  - "Importers pay the higher of this and the forced-labor 301."

@@ -1,0 +1,8 @@
+scenario_id: s122_refunds_upheld
+title: Section 122 refunds upheld
+description: Refund estimate for Section 122 duties paid on Feb 24 - Jul 24, 2026 entries if the CIT ruling is upheld for all importers.
+refund_mode: true
+params:
+  refund_actions: "s122_surcharge"
+assumptions:
+  - "Assumes relief is extended to all importers; today it is limited to the plaintiffs and stayed on appeal."

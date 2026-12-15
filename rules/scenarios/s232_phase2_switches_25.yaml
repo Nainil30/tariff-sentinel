@@ -1,0 +1,25 @@
+scenario_id: s232_phase2_switches_25
+title: Section 232 Phase 2 at 25% on switches
+description: 25% on finished switches (8517.62) and chip-bearing spares (optics, line cards).
+effective_date: 2027-04-01
+extra_rules:
+  - action_id: s232_semis_p2
+    name: Section 232 semiconductors Phase 2 (hypothetical)
+    authority: Section 232, Trade Expansion Act of 1962
+    status: proposed
+    verification: needs_verification
+    supersedes: ["s301_forced_labor.*"]
+    source_urls: ["https://ajprotech.com/blog/articles/section-232-phase-2-the-tariff-question-nobody-asks-at-hardware-kickoff.html"]
+    last_verified: 2026-12-14
+    notes: Hypothetical. Phase 2 scope and rate have not been set.
+    variants:
+      - id: switches25
+        country_scope: ["*"]
+        hts_scope: ["851762", "851779"]
+        rate: 0.25
+        rate_type: additive
+params:
+  offset_credit_pct: 0.0
+assumptions:
+  - "Rate, scope and effective date (Apr 1, 2027) are assumptions; Phase 2 is pending."
+  - "Set params.offset_credit_pct (e.g. 0.4) to model an offset program crediting part of the duty."

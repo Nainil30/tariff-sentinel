@@ -1,0 +1,115 @@
+# IEEPA tariffs. Struck down by the Supreme Court on Feb 20, 2026 and ended by EO 14389.
+# Historical only: used for the refund estimator. Rates are simplified to the main periods.
+action_id: ieepa_reciprocal
+name: IEEPA reciprocal tariffs (historical)
+authority: International Emergency Economic Powers Act
+destination: US
+status: struck_down
+verification: needs_verification
+effective_from: 2025-04-05
+effective_to: 2026-02-24
+exemption_lists: [ieepa_annex_ii_electronics]
+usmca_exempt: true
+source_urls:
+  - https://www.federalregister.gov/documents/2026/02/25/2026-03832/ending-certain-tariff-actions
+  - https://www.federalregister.gov/documents/2025/08/06/2025-15010/further-modifying-the-reciprocal-tariff-rates
+  - https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/
+last_verified: 2026-12-14
+notes: >
+  Simplified history: 10% baseline from Apr 5, 2025; country rates from Aug 7, 2025 (EO 14326);
+  China at 10% from Nov 10, 2025 (EO 14358). The Apr 9-May 13, 2025 China spike and India's
+  additional 25% are omitted. Refunds run through CBP's CAPE process in ACE.
+variants:
+  - id: baseline10_2025
+    ch99_codes: ["9903.01.25"]
+    country_scope: ["*"]
+    country_exclude: [CA, MX, CN, HK]
+    effective_to: 2025-08-07
+    rate: 0.10
+    rate_type: additive
+  - id: cn10
+    ch99_codes: ["9903.01.25"]
+    country_scope: [CN, HK]
+    rate: 0.10
+    rate_type: additive
+  - id: country_2025_08
+    ch99_codes: ["9903.01.43"]
+    country_scope: [MY, TH]
+    effective_from: 2025-08-07
+    rate: 0.19
+    rate_type: additive
+  - id: country_2025_08_20
+    ch99_codes: ["9903.01.43"]
+    country_scope: [TW, VN]
+    effective_from: 2025-08-07
+    rate: 0.20
+    rate_type: additive
+  - id: country_2025_08_10
+    ch99_codes: ["9903.01.25"]
+    country_scope: [UK, SG, BR, IN]
+    effective_from: 2025-08-07
+    rate: 0.10
+    rate_type: additive
+  - id: cap15_eu_jp_kr
+    ch99_codes: ["9903.02.19"]
+    country_scope: [EU, JP, KR]
+    effective_from: 2025-08-07
+    rate: 0.15
+    rate_type: cap_total
+    cap: 0.15
+---
+action_id: ieepa_fentanyl
+name: IEEPA fentanyl / border tariffs (historical)
+authority: International Emergency Economic Powers Act
+destination: US
+status: struck_down
+verification: needs_verification
+effective_from: 2025-02-04
+effective_to: 2026-02-24
+usmca_exempt: true
+source_urls:
+  - https://www.federalregister.gov/documents/2025/11/07/2025-19825/modifying-duties-addressing-the-synthetic-opioid-supply-chain-in-the-peoples-republic-of-china
+  - https://www.federalregister.gov/documents/2026/02/25/2026-03832/ending-certain-tariff-actions
+last_verified: 2026-12-14
+notes: >
+  China 10% from Feb 4, 2025, 20% from Mar 4, 2025, 10% from Nov 10, 2025 (EO 14357).
+  Mexico and Canada 25% on non-USMCA goods from Mar 4, 2025 (Canada 35% from Aug 1, 2025).
+variants:
+  - id: cn10_feb
+    ch99_codes: ["9903.01.20"]
+    country_scope: [CN, HK]
+    effective_to: 2025-03-04
+    rate: 0.10
+    rate_type: additive
+  - id: cn20
+    ch99_codes: ["9903.01.24"]
+    country_scope: [CN, HK]
+    effective_from: 2025-03-04
+    effective_to: 2025-11-10
+    rate: 0.20
+    rate_type: additive
+  - id: cn10_nov
+    ch99_codes: ["9903.01.24"]
+    country_scope: [CN, HK]
+    effective_from: 2025-11-10
+    rate: 0.10
+    rate_type: additive
+  - id: mx25
+    ch99_codes: ["9903.01.01"]
+    country_scope: [MX]
+    effective_from: 2025-03-04
+    rate: 0.25
+    rate_type: additive
+  - id: ca25
+    ch99_codes: ["9903.01.10"]
+    country_scope: [CA]
+    effective_from: 2025-03-04
+    effective_to: 2025-08-01
+    rate: 0.25
+    rate_type: additive
+  - id: ca35
+    ch99_codes: ["9903.01.10"]
+    country_scope: [CA]
+    effective_from: 2025-08-01
+    rate: 0.35
+    rate_type: additive

@@ -1,0 +1,14 @@
+list_id: ieepa_annex_ii_electronics
+name: IEEPA reciprocal-tariff electronics exemption (Apr 11, 2025 memorandum)
+status: struck_down
+verification: needs_verification
+version: "2025-04-11"
+hts_prefixes: ["8471", "847330", "8486", "851713", "851762", "852351", "852852", "8541", "8542"]
+source_urls:
+  - https://www.exfreight.com/ieepa-reciprocal-tariffs-2025-2026-country-rates-and-importer-guide/
+last_verified: 2026-12-14
+notes: Historical. Exempted computers, smartphones, network equipment and chips from reciprocal tariffs only.
+history:
+  - version: "2025-04-11"
+    date: 2025-04-11
+    change: created

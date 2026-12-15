@@ -1,0 +1,40 @@
+[ {
+  "htsno" : "",
+  "indent" : "3",
+  "description" : "Other:",
+  "superior" : "true",
+  "units" : [ ],
+  "general" : "",
+  "special" : "",
+  "other" : "",
+  "footnotes" : null,
+  "quotaQuantity" : null,
+  "additionalDuties" : null,
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "8544.42.20.00",
+  "indent" : "4",
+  "description" : "Of a kind used for telecommunications",
+  "superior" : null,
+  "units" : [ "No." ],
+  "general" : "Free",
+  "special" : "",
+  "other" : "35%",
+  "footnotes" : [ ],
+  "quotaQuantity" : null,
+  "additionalDuties" : null,
+  "addiitionalDuties" : null
+}, {
+  "htsno" : "8544.42.90",
+  "indent" : "4",
+  "description" : "Other",
+  "superior" : null,
+  "units" : [ "" ],
+  "general" : "2.6%",
+  "special" : "Free (A,AU,B,BH,CL,CO,D,E,IL,JO,KR,MA,OM,P,PA,PE,S,SG)",
+  "other" : "35%",
+  "footnotes" : [ ],
+  "quotaQuantity" : null,
+  "additionalDuties" : null,
+  "addiitionalDuties" : null
+} ]

@@ -1,0 +1,155 @@
+# Golden cases, written before the resolver. Each value is worked out by hand from the rule
+# text and must match to the cent. $10,000.00 per unit, US destination, air, no fees unless stated.
+# MFN: 8517.62/8504.40/8542.31/8544.42.20 Free; 8414.59.65 2.3%; 7616.99.51 2.5%.
+defaults:
+  destination: US
+  value: "10000.00"
+  entry_date: 2026-12-14
+  mode: air
+  flow: spare
+  include_fees: false
+
+cases:
+  - id: g01_switch_my_note52b
+    why: 8517.62 from Malaysia is exempt from the forced-labor 301 under note 52(b)
+    request: {hts: "8517.62.00.20", origin: MY, flow: finished}
+    expect: {duty_total: "0.00", excluded: {"s301_forced_labor.tier10": "note 52"}}
+  - id: g02_psu_my_10
+    why: Power supplies are not on note 52(b); Malaysia is in the 10% tier
+    request: {hts: "8504.40.95.40", origin: MY}
+    expect: {duty_total: "1000.00", layers: {"s301_forced_labor.tier10": "1000.00"}}
+  - id: g03_psu_tw_cap10
+    why: Taiwan is MFN topped up to 10% total; MFN Free so overlay is 10%
+    request: {hts: "8504.40.95.40", origin: TW}
+    expect: {duty_total: "1000.00", layers: {"s301_forced_labor.cap10_eu_tw": "1000.00"}}
+  - id: g04_fan_tw_cap10
+    why: Fan MFN 2.3% plus top-up of 7.7% to reach 10% total
+    request: {hts: "8414.59.65.60", origin: TW}
+    expect: {duty_total: "1000.00", base_duty: "230.00", layers: {"s301_forced_labor.cap10_eu_tw": "770.00"}}
+  - id: g05_fan_eu_cap10
+    why: EU treated like Taiwan, 10% total including MFN
+    request: {hts: "8414.59.65.60", origin: EU}
+    expect: {duty_total: "1000.00", base_duty: "230.00"}
+  - id: g06_fan_jp_cap125
+    why: Japan topped up to 12.5% total including MFN
+    request: {hts: "8414.59.65.60", origin: JP}
+    expect: {duty_total: "1250.00", layers: {"s301_forced_labor.cap125_jp_kr_ch": "1020.00"}}
+  - id: g07_fan_my_additive
+    why: Malaysia tier is additive on top of MFN
+    request: {hts: "8414.59.65.60", origin: MY}
+    expect: {duty_total: "1230.00"}
+  - id: g08_psu_mx_usmca
+    why: USMCA-qualifying goods from Mexico are exempt (9903.05.94)
+    request: {hts: "8504.40.95.40", origin: MX, usmca_qualifies: true}
+    expect: {duty_total: "0.00", excluded: {"s301_forced_labor.tier10": "USMCA"}}
+  - id: g09_psu_mx_non_usmca
+    why: Non-qualifying Mexico goods pay 10%
+    request: {hts: "8504.40.95.40", origin: MX}
+    expect: {duty_total: "1000.00"}
+  - id: g10_switch_cn_stack
+    why: China 8517.62 pays the 2018 List 3 25%; forced-labor 301 knocked out by note 52(b)
+    request: {hts: "8517.62.00.20", origin: CN, flow: finished}
+    expect: {duty_total: "2500.00", layers: {"s301_china_2018.list1_2_3_25": "2500.00"}, excluded: {"s301_forced_labor.tier125": "note 52"}}
+  - id: g11_psu_cn_stack
+    why: China PSU stacks List 3 25% and forced-labor 12.5%
+    request: {hts: "8504.40.95.40", origin: CN}
+    expect: {duty_total: "3750.00"}
+  - id: g12_chip_cn_supersedes
+    why: 2024 semiconductor increase (50%) supersedes the 25% list rate
+    request: {hts: "8542.31.00.75", origin: CN}
+    expect: {duty_total: "5000.00", excluded: {"s301_china_2018.list1_2_3_25": "superseded"}}
+  - id: g13_ec_psu_my_higher_of
+    scenario: excess_capacity_as_proposed
+    why: Excess capacity 18% vs forced-labor 10%, pay the higher (18%)
+    request: {hts: "8504.40.95.40", origin: MY, entry_date: 2027-06-01}
+    expect: {duty_total: "1800.00", layers: {"s301_forced_labor.tier10": "1000.00", "s301_excess_capacity.asean18": "800.00"}}
+  - id: g14_ec_psu_vn
+    scenario: excess_capacity_as_proposed
+    why: Vietnam 35% vs 12.5%, pay 35%
+    request: {hts: "8504.40.95.40", origin: VN, entry_date: 2027-06-01}
+    expect: {duty_total: "3500.00"}
+  - id: g15_ec_switch_my_annex_a
+    scenario: excess_capacity_as_proposed
+    why: 8517.62 is on Annex A and note 52(b), so neither 301 applies
+    request: {hts: "8517.62.00.20", origin: MY, flow: finished, entry_date: 2027-06-01}
+    expect: {duty_total: "0.00", excluded: {"s301_excess_capacity.asean18": "Annex A"}}
+  - id: g16_ec_fan_eu_cap15
+    scenario: excess_capacity_as_proposed
+    why: EU excess capacity is 15% net of MFN; higher than the 10% forced-labor total
+    request: {hts: "8414.59.65.60", origin: EU, entry_date: 2027-06-01}
+    expect: {duty_total: "1500.00", base_duty: "230.00"}
+  - id: g17_ec_psu_cn
+    scenario: excess_capacity_as_proposed
+    why: China PSU = List 3 25% + higher of (forced-labor 12.5%, excess capacity 20%)
+    request: {hts: "8504.40.95.40", origin: CN, entry_date: 2027-06-01}
+    expect: {duty_total: "4500.00"}
+  - id: g18_hmf_ocean
+    why: HMF 0.125% on ocean shipments; MPF 0.3464% on $10,000 = 34.64 (above the 34.58 minimum)
+    request: {hts: "8504.40.95.40", origin: MY, mode: ocean, include_fees: true}
+    expect: {duty_total: "1000.00", hmf: "12.50", mpf: "34.64"}
+  - id: g19_hmf_air
+    why: No HMF on air shipments
+    request: {hts: "8504.40.95.40", origin: MY, mode: air, include_fees: true}
+    expect: {hmf: "0.00", mpf: "34.64"}
+  - id: g20_mpf_min
+    why: 0.3464% of $5,000 = 17.32, raised to the FY2027 minimum of 34.58
+    request: {hts: "8504.40.95.40", origin: MY, value: "5000.00", include_fees: true}
+    expect: {mpf: "34.58"}
+  - id: g21_mpf_max
+    why: 0.3464% of $500,000 = 1,732.00, capped at the FY2027 maximum of 670.86
+    request: {hts: "8504.40.95.40", origin: MY, value: "500000.00", include_fees: true}
+    expect: {mpf: "670.86"}
+  - id: g22_mpf_usmca_exempt
+    why: USMCA-originating goods from Mexico pay no MPF
+    request: {hts: "8504.40.95.40", origin: MX, usmca_qualifies: true, include_fees: true}
+    expect: {mpf: "0.00", duty_total: "0.00"}
+  - id: g23_exclusion_last_day
+    why: Illustrative China 301 exclusion still applies on Jan 9, 2027; forced-labor 12.5% applies
+    request: {hts: "8544.42.20.00", origin: CN, entry_date: 2027-01-09}
+    expect: {duty_total: "1250.00", excluded: {"s301_china_2018.list1_2_3_25": "exclusion"}}
+  - id: g24_exclusion_expired
+    why: From Jan 10, 2027 the exclusion has lapsed, so List 3 25% applies again
+    request: {hts: "8544.42.20.00", origin: CN, entry_date: 2027-01-10}
+    expect: {duty_total: "3750.00"}
+  - id: g25_in_transit_exempt
+    why: Loaded Jul 20 and entered Jul 27, 2026 - inside the forced-labor in-transit window
+    request: {hts: "8504.40.95.40", origin: MY, entry_date: 2026-07-27, loading_date: 2026-07-20}
+    expect: {duty_total: "0.00", excluded: {"s301_forced_labor.tier10": "in-transit"}}
+  - id: g26_in_transit_too_late
+    why: Entered Jul 28, 2026 - the in-transit window has closed
+    request: {hts: "8504.40.95.40", origin: MY, entry_date: 2026-07-28, loading_date: 2026-07-20}
+    expect: {duty_total: "1000.00"}
+  - id: g27_metal_content_based
+    why: Before Apr 6, 2026 the 232 derivative duty was 50% of the aluminum content (60% of value); MFN 2.5%
+    request: {hts: "7616.99.51.90", origin: MY, entry_date: 2026-03-02, metal_content: {aluminum: "0.6"}}
+    expect: {duty_total: "3250.00", layers: {"s232_metals_content.aluminum_content_50": "3000.00"}, excluded: {"s122_surcharge.all10": "superseded"}}
+  - id: g28_metal_full_value
+    why: From Apr 6, 2026 articles of aluminum pay 50% on full value; forced-labor 301 does not stack
+    request: {hts: "7616.99.51.90", origin: MY, metal_content: {aluminum: "0.6"}}
+    expect: {duty_total: "5250.00"}
+  - id: g29_s122_historical
+    why: Section 122 surcharge 10% on an Apr 2026 entry (historical, refund candidate)
+    request: {hts: "8504.40.95.40", origin: MY, entry_date: 2026-04-01}
+    expect: {duty_total: "1000.00", layers: {"s122_surcharge.all10": "1000.00"}}
+  - id: g30_ieepa_historical_cn
+    why: Dec 2025 China PSU = List 3 25% + fentanyl 10% + reciprocal 10%
+    request: {hts: "8504.40.95.40", origin: CN, entry_date: 2025-12-01}
+    expect: {duty_total: "4500.00"}
+  - id: g31_phase2_25
+    scenario: s232_phase2_switches_25
+    why: Hypothetical Phase 2 at 25% on finished switches from Malaysia
+    request: {hts: "8517.62.00.20", origin: MY, flow: finished, entry_date: 2027-06-01}
+    expect: {duty_total: "2500.00"}
+  - id: g32_phase2_dc_exempt
+    scenario: s232_phase2_dc_exempt
+    why: Same, but US data center end use is exempt
+    request: {hts: "8517.62.00.20", origin: MY, flow: finished, entry_date: 2027-06-01, end_use: us_data_center}
+    expect: {duty_total: "0.00", excluded: {"s232_semis_p2.switches25": "end-use"}}
+  - id: g33_component_to_cm
+    why: Components shipped to a CM in Malaysia are not US entries
+    request: {hts: "8504.40.95.40", origin: CN, destination: MY, flow: component}
+    expect: {duty_total: "0.00"}
+  - id: g34_india_cif
+    why: India uses CIF; 20% BCD on (10,000 + 300 freight + 50 insurance)
+    request: {hts: "8517.62.00.20", origin: MY, destination: IN, flow: finished, freight: "300.00", insurance: "50.00"}
+    expect: {duty_total: "2070.00", customs_value_usd: "10350.00"}

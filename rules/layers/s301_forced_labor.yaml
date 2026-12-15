@@ -1,0 +1,59 @@
+# Section 301 actions on economies that fail to impose and enforce a forced-labor import ban.
+# Verified 2026-12-14 against the live USITC HTS (2026 Revision 24, headings 9903.05.20-9903.05.98)
+# and the USTR notice 91 FR 47318 (FR Doc 2026-15181).
+action_id: s301_forced_labor
+name: Section 301 forced-labor action (60 economies)
+authority: Section 301, Trade Act of 1974
+destination: US
+status: in_force
+verification: verified
+effective_from: 2026-07-24
+effective_to: null
+in_transit_rule:
+  loaded_before: 2026-07-24
+  entered_before: 2026-07-28
+  ch99_code: "9903.05.85"
+exemption_lists: [note_52b, s232_goods_9903_05_90]
+usmca_exempt: true          # 9903.05.93 (Canada) and 9903.05.94 (Mexico), U.S. note 52(g)/(h)
+hts_scope: ["*"]
+source_urls:
+  - https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies-related-to-the-failure-of-each-economy-to-impose
+  - https://hts.usitc.gov/search?query=9903.05.86
+last_verified: 2026-12-14
+notes: >
+  Rates verified from the HTS heading text. EU and Taiwan pay MFN topped up to 10% total
+  (9903.05.38/.39, 9903.05.75/.76). Japan, South Korea and Switzerland pay MFN topped up to
+  12.5% total (9903.05.48/.49, .70/.71, .73/.74). Country-specific product carve-outs in
+  U.S. note 52(j) (9903.05.96-9903.06.21) are not modeled; see docs/RULE_ENGINE.md.
+variants:
+  - id: tier10
+    ch99_codes: ["9903.05.22", "9903.05.26", "9903.05.28", "9903.05.29", "9903.05.35", "9903.05.37",
+                 "9903.05.40", "9903.05.42", "9903.05.44", "9903.05.45", "9903.05.50", "9903.05.54",
+                 "9903.05.55", "9903.05.62", "9903.05.72", "9903.05.78", "9903.05.81"]
+    country_scope: [AR, BD, KH, CA, EC, SV, GT, HN, IN, ID, JO, MY, MX, PK, LK, TT, UK]
+    rate: 0.10
+    rate_type: additive
+  - id: tier125
+    ch99_codes: ["9903.05.20", "9903.05.21", "9903.05.23", "9903.05.24", "9903.05.25", "9903.05.27",
+                 "9903.05.30", "9903.05.31", "9903.05.32", "9903.05.33", "9903.05.34", "9903.05.36",
+                 "9903.05.41", "9903.05.43", "9903.05.46", "9903.05.47", "9903.05.51", "9903.05.52",
+                 "9903.05.53", "9903.05.56", "9903.05.57", "9903.05.58", "9903.05.59", "9903.05.60",
+                 "9903.05.61", "9903.05.63", "9903.05.64", "9903.05.65", "9903.05.66", "9903.05.67",
+                 "9903.05.68", "9903.05.69", "9903.05.77", "9903.05.79", "9903.05.80", "9903.05.82",
+                 "9903.05.83", "9903.05.84"]
+    country_scope: [DZ, AO, AU, BS, BH, BR, CL, CN, CO, CR, DO, EG, GY, HK, IQ, IL, KZ, KW, LY, MA,
+                    NZ, NI, NG, "NO", OM, PE, PH, QA, RU, SA, SG, ZA, TH, TR, AE, UY, VE, VN]
+    rate: 0.125
+    rate_type: additive
+  - id: cap10_eu_tw
+    ch99_codes: ["9903.05.38", "9903.05.39", "9903.05.75", "9903.05.76"]
+    country_scope: [EU, TW]
+    rate: 0.10
+    rate_type: cap_total
+    cap: 0.10
+  - id: cap125_jp_kr_ch
+    ch99_codes: ["9903.05.48", "9903.05.49", "9903.05.70", "9903.05.71", "9903.05.73", "9903.05.74"]
+    country_scope: [JP, KR, CH]
+    rate: 0.125
+    rate_type: cap_total
+    cap: 0.125

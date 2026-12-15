@@ -1,0 +1,13 @@
+scenario_id: excess_capacity_fallback
+title: Excess-capacity 301, fallback rates
+description: Higher fallback rates if consultations fail.
+effective_date: 2027-03-01
+activate_rules: ["s301_excess_capacity.*"]
+rule_overrides:
+  s301_excess_capacity.asean18: {rate: 0.25}
+  s301_excess_capacity.bd18: {rate: 0.20}
+  s301_excess_capacity.tw_kr15: {rate: 0.25, cap: 0.25}
+  s301_excess_capacity.eu_jp_ch15: {rate: 0.20, cap: 0.20}
+  s301_excess_capacity.cn20: {rate: 0.40}
+assumptions:
+  - "Fallback rates from secondary reporting of the proposal; Vietnam, India and Singapore unchanged."

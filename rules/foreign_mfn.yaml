@@ -1,0 +1,26 @@
+# Base duty at non-US destinations. Most networking lines are duty-free under the WTO
+# Information Technology Agreement (ITA). The exceptions below are approximate and flagged.
+destinations:
+  CA: {basis: FOB, currency: CAD, default_rate: 0.0}
+  MX: {basis: CIF, currency: MXN, default_rate: 0.0}
+  BR:
+    basis: CIF
+    currency: BRL
+    default_rate: 0.0
+    lines:
+      - {hts_prefix: "851762", rate: 0.16, verification: needs_verification, note: "Brazil II on network equipment; ex-tarifario relief possible"}
+  EU: {basis: CIF, currency: EUR, default_rate: 0.0, lines: [{hts_prefix: "841459", rate: 0.023, verification: needs_verification}]}
+  UK: {basis: CIF, currency: GBP, default_rate: 0.0}
+  IN:
+    basis: CIF
+    currency: INR
+    default_rate: 0.0
+    lines:
+      - {hts_prefix: "851762", rate: 0.20, verification: needs_verification, note: "India BCD on certain network equipment"}
+      - {hts_prefix: "850440", rate: 0.15, verification: needs_verification}
+  JP: {basis: CIF, currency: JPY, default_rate: 0.0}
+  SG: {basis: CIF, currency: SGD, default_rate: 0.0}
+  CN: {basis: CIF, currency: CNY, default_rate: 0.0}
+source_urls:
+  - https://www.wto.org/english/tratop_e/inftec_e/inftec_e.htm
+last_verified: 2026-12-14

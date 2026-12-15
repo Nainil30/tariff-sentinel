@@ -1,0 +1,27 @@
+# 2024 four-year review increases: semiconductors (HTS 8541/8542) at 50% from Jan 1, 2025.
+action_id: s301_china_2024
+name: Section 301 China 2024 increases (semiconductors)
+authority: Section 301, Trade Act of 1974
+destination: US
+status: in_force
+verification: verified
+effective_from: 2025-01-01
+effective_to: null
+supersedes: [s301_china_2018.list1_2_3_25]
+exemption_lists: []
+source_urls:
+  - https://hts.usitc.gov/search?query=9903.91.05
+last_verified: 2026-12-14
+notes: >
+  9903.91.05 reads "+ 50%" for articles of China in U.S. note 31(f), effective Jan 1, 2025.
+  It replaces the 25% list rate for those lines. Which 8541/8542 subheadings are in note 31(f)
+  should be confirmed; treated as all of 8541 and 8542 except solar (8541.42/43).
+variants:
+  - id: semis_50
+    ch99_codes: ["9903.91.05"]
+    country_scope: [CN, HK]
+    hts_scope: ["8541", "8542"]
+    hts_exclude: ["854142", "854143"]
+    rate: 0.50
+    rate_type: additive
+    verification: needs_verification
