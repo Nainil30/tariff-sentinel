@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tariff-sentinel"
+version = "1.0.0"
+description = "Free, open-source tariff exposure engine for data center networking hardware (planning estimates only)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Nainil30" }]
+keywords = ["tariffs", "supply-chain", "hts", "section-301", "duckdb", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3.11",
+  "Intended Audience :: Manufacturing",
+]
+# Pinned to the versions the project was built and tested with (December 2026).
+dependencies = [
+  "typer==0.29.3",
+  "pydantic==2.14.4",
+  "PyYAML==6.0.5",
+  "duckdb==2.0.1",
+  "pandas==3.1.2",
+  "pyarrow==26.0.1",
+  "httpx==0.29.0",
+  "fastapi==0.168.1",
+  "uvicorn==0.57.0",
+  "mcp==2.3.0",
+  "streamlit==1.68.0",
+  "plotly==7.2.0",
+  "feedparser==6.0.14",
+  "python-dotenv==1.2.4",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==9.2.0",
+  "hypothesis==6.173.3",
+  "pytest-cov==7.1.0",
+  "ruff==0.17.7",
+]
+# Optional: semantic notice search / dedup. The app degrades gracefully without it.
+retrieval = [
+  "sentence-transformers",
+  "chromadb",
+]
+# Optional: headless screenshots of the Streamlit app for the README.
+screenshots = [
+  "playwright",
+]
+
+[project.scripts]
+ts = "tariff_sentinel.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["network: needs internet (skipped by default in CI)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["data", "docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+ignore = ["E501", "B008"]
+
+[tool.coverage.run]
+source = ["tariff_sentinel"]
+omit = ["src/tariff_sentinel/ui/*", "src/tariff_sentinel/mcp_server.py"]
